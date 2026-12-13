@@ -1,3 +1,5 @@
+### NOTE : The project is terminated for some reasons (it has just completed phase 1 which is nearly 8%-10% of complete project)
+
 # Olist Data Production Pipeline
 
 [![Python Version](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/)
